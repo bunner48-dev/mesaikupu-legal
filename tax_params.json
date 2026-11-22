@@ -22,7 +22,7 @@
       "sgkRate": 0.14,
       "unemploymentRate": 0.01,
       "stampRate": 0.00759,
-      "ceilingMultiplier": 7.5,
+      "ceilingMultiplier": 9,
       "brackets": [
         { "limit": 190000, "rate": 0.15 },
         { "limit": 400000, "rate": 0.20 },
